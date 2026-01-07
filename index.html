@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Planejamento Mensal - G30 Dante</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0a0a0a; /* Fundo Preto G30 */
+            color: #f4f4f5;
+        }
+        .task-checkbox:checked + span {
+            text-decoration: line-through;
+            color: #71717a;
+        }
+        .g30-card {
+            background-color: #171717;
+            border: 1px solid #262626;
+        }
+        .g30-border-orange {
+            border-left: 4px solid #f97316; /* Laranja G30 */
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Cabeçalho -->
+    <header class="max-w-6xl mx-auto mb-10 flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <div>
+            <div class="flex items-center gap-3 mb-1">
+                <div class="w-8 h-8 bg-orange-600 rounded flex items-center justify-center font-bold text-black text-xl">G</div>
+                <h1 class="text-3xl font-bold text-white">Planejamento Mensal I <span class="text-orange-500">Dante</span></h1>
+            </div>
+            <p class="text-zinc-400">Foco Operacional da Loja - Janeiro 2024</p>
+        </div>
+        <div class="flex items-center gap-2 g30-card p-3 rounded-xl shadow-lg border border-zinc-800">
+            <div class="bg-orange-500/10 p-2 rounded-full">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                </svg>
+            </div>
+            <div>
+                <p class="text-[10px] text-zinc-500 uppercase font-bold tracking-wider">Status Atualizado</p>
+                <p class="text-sm font-semibold text-zinc-200">Janeiro / 2024</p>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+        
+        <!-- Estatísticas Rápidas -->
+        <div class="md:col-span-3 grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div class="g30-card p-6 rounded-2xl g30-border-orange">
+                <p class="text-sm text-zinc-400 font-medium">Meta do Mês</p>
+                <div class="flex items-baseline gap-2">
+                    <h2 class="text-3xl font-bold text-white">26</h2>
+                    <span class="text-sm text-zinc-500">Veículos</span>
+                </div>
+                <div class="mt-2 w-full bg-zinc-800 rounded-full h-1.5">
+                    <div class="bg-orange-500 h-1.5 rounded-full" style="width: 15%"></div>
+                </div>
+            </div>
+
+            <div class="g30-card p-6 rounded-2xl g30-border-orange">
+                <p class="text-sm text-zinc-400 font-medium">Vendas Dezembro</p>
+                <div class="flex items-baseline gap-2">
+                    <h2 class="text-3xl font-bold text-white">21</h2>
+                    <span class="text-sm text-zinc-500">Veículos Vendidos</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Próximos Passos -->
+        <div class="md:col-span-2 space-y-6">
+            <section class="g30-card p-6 rounded-2xl">
+                <div class="flex items-center justify-between mb-6">
+                    <h3 class="text-xl font-bold text-white flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-3 7h3m-3 4h3m-6-4h.01M9 16h.01" />
+                        </svg>
+                        Agenda & Tarefas Dante
+                    </h3>
+                    <span class="text-[10px] font-bold text-black bg-orange-500 px-2 py-1 rounded">CHECKLIST</span>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- REUNIÃO GIDEÃO AGENDADA -->
+                    <div class="p-4 rounded-xl bg-orange-500/10 border border-orange-500/30 shadow-inner relative overflow-hidden">
+                        <div class="absolute right-0 top-0 h-full w-1 bg-orange-500"></div>
+                        <div class="flex flex-col">
+                            <div class="flex items-center gap-2">
+                                <span class="bg-orange-500 text-black text-[10px] font-bold px-2 py-0.5 rounded">SISTEMA</span>
+                                <span class="text-orange-100 font-bold text-lg">Reunião Interna: Dúvidas Gideão</span>
+                            </div>
+                            <div class="flex items-center gap-4 mt-2">
+                                <span class="text-orange-500 flex items-center gap-1 text-sm font-semibold uppercase tracking-wider">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                    </svg>
+                                    Segunda - 12 de Janeiro
+                                </span>
+                                <span class="text-orange-500 flex items-center gap-1 text-sm font-semibold uppercase tracking-wider">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                    </svg>
+                                    14:00 hrs
+                                </span>
+                            </div>
+                            <span class="text-zinc-400 text-xs mt-2 italic font-medium">Objetivo: Sanar dificuldades operacionais da Karen e Douglas com a ferramenta.</span>
+                        </div>
+                    </div>
+
+                    <!-- TREINAMENTO PRÉ-ATENDIMENTO -->
+                    <div class="p-4 rounded-xl bg-zinc-800/40 border border-zinc-700 shadow-inner relative overflow-hidden opacity-80">
+                        <div class="flex flex-col">
+                            <span class="text-zinc-100 font-bold text-lg">Treinamento de Pré-atendimento (Giovana)</span>
+                            <div class="flex items-center gap-4 mt-1">
+                                <span class="text-zinc-500 flex items-center gap-1 text-sm font-semibold uppercase tracking-wider">
+                                    08 de Janeiro
+                                </span>
+                                <span class="text-zinc-500 flex items-center gap-1 text-sm font-semibold uppercase tracking-wider">
+                                    15:00 hrs
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <label class="flex items-start gap-3 p-4 rounded-xl hover:bg-zinc-800/50 cursor-pointer transition-colors border border-zinc-800">
+                        <input type="checkbox" class="task-checkbox mt-1 h-5 w-5 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500">
+                        <span class="text-zinc-300"><strong>Kauan:</strong> Enviar print da ocorrência incorreta no Gideão para Carol antes da reunião de segunda.</span>
+                    </label>
+
+                    <label class="flex items-start gap-3 p-4 rounded-xl hover:bg-zinc-800/50 cursor-pointer transition-colors border border-zinc-800">
+                        <input type="checkbox" class="task-checkbox mt-1 h-5 w-5 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500">
+                        <span class="text-zinc-300"><strong>Vendas:</strong> Karen: Iniciar blocos de 30 minutos de ligações focadas em agendamento.</span>
+                    </label>
+
+                    <label class="flex items-start gap-3 p-4 rounded-xl hover:bg-zinc-800/50 cursor-pointer transition-colors border border-zinc-800">
+                        <input type="checkbox" class="task-checkbox mt-1 h-5 w-5 rounded border-zinc-700 bg-zinc-900 text-orange-600 focus:ring-orange-500">
+                        <span class="text-zinc-300"><strong>Marketing:</strong> Produzir vídeo de compra destacando avaliação em 30 minutos para tráfego pago.</span>
+                    </label>
+                </div>
+            </section>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                <section class="g30-card p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                        </svg>
+                        Marketing & Conteúdo
+                    </h3>
+                    <ul class="text-sm space-y-3 text-zinc-400 font-medium">
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span> Carrossel > Vídeos no Instagram.</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span> Foto simples com Logo (Evitar fundo preto).</li>
+                        <li class="flex items-center gap-2"><span class="w-1.5 h-1.5 bg-orange-500 rounded-full"></span> Tráfego focado na compra de veículos.</li>
+                    </ul>
+                </section>
+
+                <section class="g30-card p-6 rounded-2xl">
+                    <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                        </svg>
+                        Estrutura SDR
+                    </h3>
+                    <div class="bg-orange-500/10 p-3 rounded-lg mb-4 border border-orange-500/20">
+                        <p class="text-sm text-zinc-200 font-semibold">Karen: Foco em Agendamento.</p>
+                    </div>
+                    <ul class="text-xs space-y-2 text-zinc-400 font-medium">
+                        <li class="flex items-center gap-2">• Videochamadas e vídeos de "bolinha".</li>
+                        <li class="flex items-center gap-2">• Qualificação rigorosa de leads.</li>
+                    </ul>
+                </section>
+            </div>
+        </div>
+
+        <!-- Coluna Direita -->
+        <div class="space-y-6">
+            <section class="g30-card p-6 rounded-2xl border-t-2 border-t-orange-500">
+                <h3 class="text-lg font-bold text-white mb-4 flex items-center gap-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-orange-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                    </svg>
+                    Destaques G30
+                </h3>
+                <div class="space-y-4">
+                    <div class="bg-zinc-800/40 p-3 rounded-lg border border-zinc-700">
+                        <p class="text-xs font-bold text-zinc-500 uppercase mb-1 tracking-widest text-[9px]">Análise de Portais</p>
+                        <p class="text-sm text-zinc-300 font-medium">Avaliar perfil de carros por portal para otimizar anúncios.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="bg-gradient-to-br from-orange-600 to-orange-700 text-black p-6 rounded-2xl shadow-xl relative overflow-hidden">
+                <h3 class="text-lg font-extrabold mb-4 uppercase tracking-tighter italic">Funil de Vendas</h3>
+                <div class="space-y-3 font-bold">
+                    <div class="flex justify-between items-center text-xs border-b border-black/10 pb-2">
+                        <span>LEADS TOTAIS</span>
+                        <span class="bg-black text-orange-500 px-2 py-0.5 rounded text-[10px]">ANALISAR</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs border-b border-black/10 pb-2">
+                        <span>AGENDAMENTOS</span>
+                        <span class="text-black/80">KAREN</span>
+                    </div>
+                    <div class="flex justify-between items-center text-xs">
+                        <span>FECHAMENTO</span>
+                        <span class="text-black/70">DANTE</span>
+                    </div>
+                </div>
+                <div class="mt-6 pt-4 border-t border-black/10">
+                    <p class="text-[9px] font-bold uppercase leading-tight opacity-90">
+                        Monitorar taxas de comparecimento para identificar gargalos.
+                    </p>
+                </div>
+            </section>
+
+            <div class="p-4 text-center">
+                <div class="inline-block px-4 py-2 bg-zinc-900 border border-zinc-800 rounded-full">
+                    <p class="text-[10px] text-zinc-500 font-bold uppercase tracking-[0.2em]">Checklist G30 - Dante</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="max-w-6xl mx-auto mt-12 text-center text-zinc-600 text-[10px] border-t border-zinc-900 pt-8 mb-12">
+        <p class="uppercase tracking-widest">G30 Automotive Intelligence &copy; 2024</p>
+        <p class="mt-2 font-semibold text-zinc-700 uppercase tracking-widest">Kauan Alves • Douglas • Karen</p>
+    </footer>
+
+</body>
+</html>
